@@ -1,24 +1,24 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it using the metadata below."
-title: "MOT Risk Index Evidence Capsule: Great Britain family and defect-group aggregates, 2024"
+title: "MOT Risk Index Evidence Capsule: Great Britain family and defect-group aggregates, 2025"
 type: dataset
 authors:
   - family-names: "Ivitskiy"
     given-names: "Igor"
     orcid: "https://orcid.org/0000-0002-9749-6414"
     affiliation: "MOT Risk Index"
-doi: "10.5281/zenodo.22975051"
+doi: "10.5281/zenodo.22071424"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.22071424"
     description: "Concept DOI (all versions)"
-version: 2024-v5
-date-released: 2026-09-26
+version: 2025-v6
+date-released: 2026-12-08
 url: "https://motriskindex.co.uk/statistics/mot-failure-rates/"
 license: CC-BY-4.0
 abstract: >-
-  This dataset publishes aggregated 2024 Great Britain MOT initial-test outcomes
-  for 625 vehicle families. It provides age-adjusted family ratios and
+  This dataset publishes aggregated 2025 Great Britain MOT initial-test outcomes
+  for 633 vehicle families. It provides age-adjusted family ratios and
   prespecified defect-group rates, excesses and over-representation ratios with
   disclosure-control thresholds; no vehicle-level or geographic records are included.
 keywords:
